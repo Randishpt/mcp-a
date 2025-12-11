@@ -1,0 +1,11 @@
+{
+  "name": "mcp-a-query-api",
+  "main": "queryServer.js",
+  "scripts": {
+    "start": "node queryServer.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}
